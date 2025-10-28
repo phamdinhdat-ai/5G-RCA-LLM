@@ -15,10 +15,6 @@ from vrca.agents.base import AgentBase
 
 
 class MonitorAlertSummaryAgent(AgentBase):
-    """
-    Base agent for monitor alert summary (Stage 1, Step 1)
-    Each monitor type has a dedicated agent instance
-    """
 
     def __init__(self, config: SystemConfig, monitor_type: MonitorType):
         super().__init__(config)

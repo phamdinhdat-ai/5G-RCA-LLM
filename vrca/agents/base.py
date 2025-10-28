@@ -1,16 +1,12 @@
 from abc import ABC, abstractmethod
 from typing import List, Dict, Any, Optional, Tuple
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field 
 from enum import Enum
 from datetime import datetime
-from vrca.configs.bian import BiAnConfig
+from vrca.configs.base import SystemConfig
 class AgentBase(ABC):
-    """
-    Abstract base class for all BiAn agents
-    Following the paper's hierarchical reasoning design
-    """
-    
-    def __init__(self, config: BiAnConfig):
+
+    def __init__(self, config: SystemConfig):
         self.config = config
         self.llm = None  # Will be initialized by subclasses
         

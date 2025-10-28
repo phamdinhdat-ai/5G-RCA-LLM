@@ -9,8 +9,8 @@ import asyncio
 import yaml
 
 
-from vrca.configs.base import SystemConfig, MonitorType, AnomalyType
-from vrca.models.structed import MonitorAlert, AlertSummary,  DeviceAnalysisReport, DeviceAnomalyAnalysis, TopologyRelation, TimelineEvent
+from vrca.configs.base import SystemConfig
+from vrca.models.structed import DeviceAnalysisReport, DeviceAnomalyAnalysis, TopologyRelation, TimelineEvent
 from vrca.models.outputs import JointScoringOutput, AnomalyAnalysisOutput, AlertSummaryOutput
 from vrca.agents.base import AgentBase
 
